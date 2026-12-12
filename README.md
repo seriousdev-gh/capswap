@@ -24,6 +24,13 @@ capswap.exe uninstall  # remove from autostart
 
 To stop: `taskkill /F /IM capswap.exe`.
 
+### Alternative autostart (without `install`)
+
+Instead of the registry, you can just put a shortcut (or a copy) of `capswap.exe`
+into the Startup folder:
+`C:\Users\<user>\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup`.
+It will run at logon like any other startup program.
+
 ## Русский
 
 Caps Lock переключает раскладку клавиатуры активного окна, Shift + Caps Lock —
@@ -46,3 +53,9 @@ capswap.exe uninstall  # убрать из автозапуска
 ```
 
 Остановить: `taskkill /F /IM capswap.exe`.
+
+### Альтернативный автозапуск (без `install`)
+
+Вместо реестра можно просто положить ярлык (или копию) `capswap.exe` в папку
+«Автозагрузка»: `C:\Users\<user>\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup`.
+Она будет запускаться при входе в систему, как любая программа из автозагрузки.
